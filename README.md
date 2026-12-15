@@ -12,7 +12,8 @@
 
 <div align="center">
 
-<img src="assets/exp-pharmeasy.svg" alt="PharmEasy - Data Science Intern, Jul 2026 to Present" title="PharmEasy - Data Science Intern (Jul 2026 - Present): Building LLM-powered customer-support automation and an OCR-based prescription reader: intent routing, tool calling, classification, OCR and entity extraction." width="49%"/>
+<img src="assets/exp-eaton.svg" alt="Eaton - Data Engineering Intern, Jan 2027 to Present" title="Eaton - Data Engineering Intern (Jan 2027 - Present): Building ETL pipelines and automating them end to end, with data analysis and warehousing on Snowflake." width="49%"/>
+<img src="assets/exp-pharmeasy.svg" alt="PharmEasy - Data Science Intern, Jul to Dec 2026" title="PharmEasy - Data Science Intern (Jul 2026 - Dec 2026): Built LLM-powered customer-support automation and an OCR-based prescription reader: intent routing, tool calling, classification, OCR and entity extraction." width="49%"/>
 <img src="assets/exp-datanorth.svg" alt="Data North Technologies - Data Science Intern, Jun to Aug 2025" title="Data North Technologies - Data Science Intern (Jun 2025 - Aug 2025): Built an invoice document-processing pipeline with PaddleOCR and a fine-tuned LayoutLMv3 for key-information extraction. 97% SeqEval F1, 94.5% OCR accuracy." width="49%"/>
 
 </div>
@@ -54,6 +55,12 @@ SMOTE rebalances 30K+ transactions from 80:20 to 50:50. XGBoost wins on F2-score
 
 An LLM-driven strategy agent decides whether to probe deeper, simplify or move on after every answer, then a coach agent writes the final report.
 → [ai-mock-interview-coach](https://github.com/ro-hit-10/ai-mock-interview-coach)
+
+### 07 · ClassVoice - voice-first records for teachers
+<img src="assets/scene-classvoice.svg" alt="A teacher's day with ClassVoice, animated user flow" width="100%"/>
+
+A teacher speaks in English, Hindi, Marathi or a mix, hears the read-back and confirms, and attendance, marks and diary entries are saved. A LangGraph + Gemini agent drafts the records, with Sarvam AI handling Indian-language speech.
+**[▶ Live demo](https://classvoice-v0g6.onrender.com/)** (first load can take about a minute) · [Source](https://github.com/ro-hit-10/ClassVoice)
 
 <br/>
 
